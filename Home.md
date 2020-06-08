@@ -1,6 +1,6 @@
 Setup a basic cluster:
 
-The main cloudFormation template is [mesos-cluster.json](../mesos-cluster.json)
+The main cloudFormation template is [mesos-cluster.json](https://github.com/markthill/mesos-setup/blob/master/cloudFormation/mesos-cluster.json)
 
 1. You can either edit the parameters in the mesos-cluster.json or edit them in the GUI when you load the stack, but you will have to change the first four parameters.
     1. The first parameter you need to change is myIPCidr which consists of your router IP address.  This is used to open up all ports to your specific IP address in your security group.  You can go to http://www.myipaddress.com/show-my-ip-address/ to get your IP address and then add /32 onto it to create the CIDR block to allow.
